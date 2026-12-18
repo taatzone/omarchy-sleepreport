@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.taatzone.sleepreport",
+  "name": "Sleep Report",
+  "version": "1.0.0",
+  "author": "taatzone",
+  "license": "MIT",
+  "description": "Stays out of the bar until a night asleep needs a look: battery lost fast, repeated wake-ups, or a closed lid that never slept. Explains what happened and why.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Sleep Report",
+    "description": "Stays out of the bar until a night asleep needs a look: battery lost fast, repeated wake-ups, or a closed lid that never slept. Explains what happened and why.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
